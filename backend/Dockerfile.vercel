@@ -3,7 +3,7 @@
 # Same Axum binary as local Docker — it just listens on Vercel's $PORT.
 # Must be small + fast-booting: single binary, no shell init.
 
-FROM rust:1.93-slim AS build
+FROM rust:1.100-slim AS build
 WORKDIR /app
 COPY Cargo.toml Cargo.lock* ./
 COPY src ./src

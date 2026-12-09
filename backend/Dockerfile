@@ -1,5 +1,5 @@
 # ---- Build ----
-FROM rust:1.93-slim AS build
+FROM rust:1.100-slim AS build
 WORKDIR /app
 COPY Cargo.toml Cargo.lock* ./
 COPY src ./src

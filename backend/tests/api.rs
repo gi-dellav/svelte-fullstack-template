@@ -24,7 +24,7 @@ async fn memory_pool() -> AnyPool {
 }
 
 fn server(pool: Option<AnyPool>) -> TestServer {
-    TestServer::new(build_router(AppState::new(pool))).expect("failed to build test server")
+    TestServer::new(build_router(AppState::new(pool)))
 }
 
 #[tokio::test]
